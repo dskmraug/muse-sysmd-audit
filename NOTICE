@@ -1,0 +1,19 @@
+muse-sysmd-audit
+Copyright 2026 Daisuke Mori
+
+This skill is an audit procedure for the always-loaded system Markdown
+files of Muse (SOUL.md, IDENTITY.md, USER.md, AGENTS.md, MEMORY.md,
+TOOLS.md): placement, single source of truth, redundancy, stale facts,
+structure, firing points, one-in-one-out budgets, and review receipts.
+It only proposes numbered candidates; edits happen after approval.
+
+Third-party attribution:
+- The audit viewpoints are in part a summary of viewpoints from
+  "agent-instructions" by Pawel Huryn (MIT License). No third-party
+  text or code is reproduced verbatim.
+
+Distribution form (0.1.0, 2026-12-26):
+- The canonical skill lives under skills/muse-sysmd-audit/ and
+  stands alone: it does not depend on any other skill or local file.
+- Wording changes from the author's in-house version (which carries an
+  environment-specific operations section) are listed in CHANGELOG.md.

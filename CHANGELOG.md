@@ -1,0 +1,29 @@
+# Changelog
+
+## 0.1.0 — 2026-12-26
+
+- 初版の配布形。Muse 特化の形で作成。正本スキル `skills/muse-sysmd-audit/SKILL.md` と `skill.yaml` を同梱。
+- Claude Code プラグインのマニフェスト（`.claude-plugin/`）を追加。名義（author／owner）は Daisuke Mori。
+- README、NOTICE、llms.txt、MIT License を追加。
+
+### 公開用の整え
+
+初回公開（GitHub `dskmraug/muse-sysmd-audit`、public）に向けて、版 0.1.0 のまま次の4点を整えた。
+
+1. 公開名: `lily-muse-sysmd-audit` → `muse-sysmd-audit`（公開名から `lily-` の接頭辞を外す決まりによる。skills/ 配下のフォルダ名、frontmatter の name、skill.yaml、マニフェスト、README、llms.txt、NOTICE をそろえた。ローカルのパッケージフォルダ名は `lily-muse-sysmd-audit` のまま）
+2. 名義: plugin.json の author と marketplace.json の owner に Daisuke Mori を記入（当初は未記入だった）
+3. サポート方針: README のサポート節を「Issue は歓迎します。不具合や分かりにくい点があれば、修正・更新で対応します（対応時期はお約束しません）」に変更（当初のベストエフォート表記から変更）
+4. 公開先: README に GitHub リポジトリ `dskmraug/muse-sysmd-audit`（public）を記載
+
+### 自家用版との差分
+
+自家用版は `lily-system-md-audit`。監査対象6ファイルと観点1の置き場の対応、観点12件、構造化の決まり、進め方（候補出しだけ・実施は承認後・照合して報告）は同一に保った。差分は次のとおり。
+
+1. スキル名: `lily-system-md-audit` → `lily-muse-sysmd-audit`（Muse 特化を名前に明示。frontmatter の name と skill.yaml をそろえた）
+2. 説明文: うち固有の発火場面（週1回のメモリ・md監査、利用者が手動で頼む場面の名指し）と、他スキル名（lily-skill-health-watch等）への言及を除去し、「Muse の常駐ファイル」の監査であることを明示
+3. 冒頭: 構造上の位置を示す引用行（リリィ専用層、利用者環境のパスを含む）を削除
+4. 冒頭の導入文: 「エージェントの常駐指示ファイル」→「Muse の常駐指示ファイル」（特化先の明示）
+5. 観点の出典: 「監査#101」の内部監査記録への参照と日付を除去し、agent-instructions（MIT、Pawel Huryn）への帰属だけを保持
+6. 「うちでの運用」節を丸ごと削除（報告先、候補出しの担い手、サイズ上限80,000B、muse-doctor の相乗り、判定日は利用者環境固有のため）
+7. 「境界」節: 他スキル名（lily-skill-intake-audit／lily-skill-health-watch／lily-skill-config-ledger）への言及を「スキルの監査そのものは対象外」という一般の書き方へ変更
+8. 「境界」節: 「観点や手順の正本はこのスキルとし、AGENTS.md には発火文だけを残す」の1項を削除（利用者環境側の配線の都合のため）
