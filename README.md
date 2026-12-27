@@ -1,12 +1,12 @@
-# muse-sysmd-audit
+# muse-sysmd-konmari
 
 Muse の常駐ファイル（システムmdファイル: SOUL.md／IDENTITY.md／USER.md／AGENTS.md／MEMORY.md／TOOLS.md）を、置き場・重複・冗長・鮮度の観点で棚卸しするスキルです。Muse の6ファイル構成に特化しています。
 
-- 正本スキル: `skills/muse-sysmd-audit/SKILL.md`
+- 正本スキル: `skills/muse-sysmd-konmari/SKILL.md`
 - Claude Code: このフォルダはプラグインとして読み込めます（`.claude-plugin/plugin.json`）
 - LLM向け索引: `llms.txt`
-- 版: 0.2.0
-- 公開先: https://github.com/dskmraug/muse-sysmd-audit （名義: Daisuke Mori）
+- 版: 0.3.0
+- 公開先: https://github.com/dskmraug/muse-sysmd-konmari （名義: Daisuke Mori）
 
 ## できること
 
@@ -29,13 +29,13 @@ Muse の常駐ファイル（システムmdファイル: SOUL.md／IDENTITY.md�
 
 ```bash
 # 例: Claude Code のユーザースキル置き場へ
-cp -r skills/muse-sysmd-audit ~/.claude/skills/
+cp -r skills/muse-sysmd-konmari ~/.claude/skills/
 ```
 
 Claude Code のプラグインとして試す場合:
 
 ```bash
-claude --plugin-dir ./muse-sysmd-audit
+claude --plugin-dir ./muse-sysmd-konmari
 ```
 
 ## 使い方
