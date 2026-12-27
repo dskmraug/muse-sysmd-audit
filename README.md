@@ -5,7 +5,7 @@ Muse の常駐ファイル（システムmdファイル: SOUL.md／IDENTITY.md�
 - 正本スキル: `skills/muse-sysmd-audit/SKILL.md`
 - Claude Code: このフォルダはプラグインとして読み込めます（`.claude-plugin/plugin.json`）
 - LLM向け索引: `llms.txt`
-- 版: 0.1.0
+- 版: 0.2.0
 - 公開先: https://github.com/dskmraug/muse-sysmd-audit （名義: Daisuke Mori）
 
 ## できること
