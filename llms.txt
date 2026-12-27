@@ -1,14 +1,14 @@
 # muse-sysmd-konmari
 
-> Audit the always-loaded system Markdown files of Muse (SOUL.md, IDENTITY.md, USER.md, AGENTS.md, MEMORY.md, TOOLS.md) for correct placement, a single source of truth, redundancy, stale facts, structure, firing points, one-in-one-out budgets, and review receipts. The audit only proposes numbered candidates; deletions and rewrites happen after the user's approval, followed by a loss check. Tailored to Muse's six-file layout.
+> Audit the always-loaded system Markdown files of Muse (SOUL.md, IDENTITY.md, USER.md, AGENTS.md, MEMORY.md, TOOLS.md). The audit runs in four stages: triage (keep / compress to a reference / remove), placement with a single source of truth, cleaning (redundancy and stale facts), and discipline (firing points, one-in-one-out budgets, review receipts). The audit only proposes numbered candidates; deletions and rewrites happen after the user's approval, followed by a loss check. Tailored to Muse's six-file layout.
 
 ## Skill
 
-- [Canonical skill](skills/muse-sysmd-konmari/SKILL.md): when to use it, the six target files, the twelve audit viewpoints, the structure rule, and the propose-first workflow.
+- [Canonical skill](skills/muse-sysmd-konmari/SKILL.md): when to use it, the six target files, the triage gate (Viewpoint 0), the four stages and their viewpoints, the structure rule, and the propose-first workflow.
 
 ## Install
 
-- [README](README.md): what it can and cannot do, how to install (skill folder or Claude Code plugin), usage, layout.
+- [README](README.md): what it can and cannot do, how to install it as a Muse custom skill, usage, layout.
 
 ## History
 
