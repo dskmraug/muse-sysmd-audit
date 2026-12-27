@@ -3,9 +3,8 @@
 Muse の常駐ファイル（システムmdファイル: SOUL.md／IDENTITY.md／USER.md／AGENTS.md／MEMORY.md／TOOLS.md）を、整理→整頓→清掃→しつけの4段階で棚卸しするスキルです。Muse の6ファイル構成に特化しています。
 
 - 正本スキル: `skills/muse-sysmd-konmari/SKILL.md`
-- Claude Code: このフォルダはプラグインとして読み込めます（`.claude-plugin/plugin.json`）
 - LLM向け索引: `llms.txt`
-- 版: 0.3.0
+- 版: 0.4.0
 - 公開先: https://github.com/dskmraug/muse-sysmd-konmari （名義: Daisuke Mori）
 
 ## できること
@@ -26,18 +25,13 @@ Muse の常駐ファイル（システムmdファイル: SOUL.md／IDENTITY.md�
 
 ## 入れ方
 
-スキルフォルダへ置く形が基本です。
+Muse のカスタムスキルとして入れます。スキルフォルダを、Muse のワークスペースにあるカスタムスキル置き場へコピーしてください。
 
 ```bash
-# 例: Claude Code のユーザースキル置き場へ
-cp -r skills/muse-sysmd-konmari ~/.claude/skills/
+cp -r skills/muse-sysmd-konmari ~/workspace/custom-skills/
 ```
 
-Claude Code のプラグインとして試す場合:
-
-```bash
-claude --plugin-dir ./muse-sysmd-konmari
-```
+コピーしたあとは、Muse のスキル一覧に `muse-sysmd-konmari` が出ることを確かめてください。
 
 ## 使い方
 
@@ -56,12 +50,11 @@ The audit runs in four stages, in order:
 
 The audit only proposes numbered candidates, each carrying its triage verdict and stage. Edits happen after the user's approval, and results are verified against the original files. Auditing skills themselves and prose editing are out of scope.
 
-Install: copy `skills/muse-sysmd-konmari/` into your skills folder, or load this folder as a Claude Code plugin (`.claude-plugin/plugin.json`). License: MIT.
+Install: copy `skills/muse-sysmd-konmari/` into the custom skills folder of your Muse workspace (`~/workspace/custom-skills/`). License: MIT.
 
 ## 構成
 
 ```
-.claude-plugin/   Claude Code プラグインのマニフェスト
 skills/           正本スキル（SKILL.md + skill.yaml）
 README.md         このファイル
 CHANGELOG.md      版の履歴（自家用版との差分もここに記録）

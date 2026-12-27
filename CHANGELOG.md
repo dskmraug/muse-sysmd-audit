@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 — 2026-12-28
+
+- 前提を Muse にそろえた。「Muse 特化」と言いながら入れ方と書き振りが Claude Code 前提だった食い違いの解消
+  - 入れ方: Muse のカスタムスキル置き場（`~/workspace/custom-skills/`）へスキルフォルダをコピーする形に変更
+  - Claude Code プラグインのマニフェスト（`.claude-plugin/plugin.json` と `marketplace.json`）を削除した
+  - README と llms.txt の説明から Claude Code 前提の案内を外し、llms.txt の要約も第0観点と4段階に合わせて更新した
+
 ## 0.3.0 — 2026-12-28
 
 - スキル名を変更した: `muse-sysmd-audit` → `muse-sysmd-konmari`（GitHub リポジトリ名、skills/ 配下のフォルダ名、frontmatter の name、skill.yaml、マニフェスト、README、llms.txt、NOTICE をそろえた。ローカルのパッケージフォルダ名も `lily-muse-sysmd-konmari` へ変更。自家用版のスキル名は `lily-muse-sysmd-konwari` とした）
