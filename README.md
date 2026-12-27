@@ -43,6 +43,21 @@ claude --plugin-dir ./muse-sysmd-konmari
 
 システムmdファイルの監査、棚卸し、常駐ファイルの点検を頼まれたときにスキルが発火します。定期のメモリ・md監査の回で、システムmd分を点検するときにも使います。監査は整理（取捨選択）から始め、残すと決めた箇条だけを整頓・清掃・しつけの順に点検します。
 
+## English summary
+
+A skill for auditing Muse's always-loaded system Markdown files (SOUL.md, IDENTITY.md, USER.md, AGENTS.md, MEMORY.md, TOOLS.md). It is specific to Muse's six-file layout.
+
+The audit runs in four stages, in order:
+
+1. **Triage** — Before anything else, each entry is judged on whether it is worth keeping at all: keep, compress into a reference to the canonical source, or remove. Entries that fail this gate are not polished or reorganized; they are proposed for removal.
+2. **Place** — Each surviving entry gets one home file and one canonical source; everything else references it.
+3. **Clean** — Redundancy, stale names and facts, and leftover template text are removed from what remains.
+4. **Discipline** — The rules that keep the files from drifting again are checked: firing points, one-in-one-out budgets, and review receipts.
+
+The audit only proposes numbered candidates, each carrying its triage verdict and stage. Edits happen after the user's approval, and results are verified against the original files. Auditing skills themselves and prose editing are out of scope.
+
+Install: copy `skills/muse-sysmd-konmari/` into your skills folder, or load this folder as a Claude Code plugin (`.claude-plugin/plugin.json`). License: MIT.
+
 ## 構成
 
 ```
