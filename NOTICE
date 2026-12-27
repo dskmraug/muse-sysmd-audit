@@ -1,4 +1,4 @@
-muse-sysmd-audit
+muse-sysmd-konmari
 Copyright 2026 Daisuke Mori
 
 This skill is an audit procedure for the always-loaded system Markdown
@@ -13,7 +13,7 @@ Third-party attribution:
   text or code is reproduced verbatim.
 
 Distribution form (0.1.0, 2026-12-26):
-- The canonical skill lives under skills/muse-sysmd-audit/ and
+- The canonical skill lives under skills/muse-sysmd-konmari/ and
   stands alone: it does not depend on any other skill or local file.
 - Wording changes from the author's in-house version (which carries an
   environment-specific operations section) are listed in CHANGELOG.md.

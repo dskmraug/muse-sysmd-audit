@@ -1,10 +1,10 @@
-# muse-sysmd-audit
+# muse-sysmd-konmari
 
 > Audit the always-loaded system Markdown files of Muse (SOUL.md, IDENTITY.md, USER.md, AGENTS.md, MEMORY.md, TOOLS.md) for correct placement, a single source of truth, redundancy, stale facts, structure, firing points, one-in-one-out budgets, and review receipts. The audit only proposes numbered candidates; deletions and rewrites happen after the user's approval, followed by a loss check. Tailored to Muse's six-file layout.
 
 ## Skill
 
-- [Canonical skill](skills/muse-sysmd-audit/SKILL.md): when to use it, the six target files, the twelve audit viewpoints, the structure rule, and the propose-first workflow.
+- [Canonical skill](skills/muse-sysmd-konmari/SKILL.md): when to use it, the six target files, the twelve audit viewpoints, the structure rule, and the propose-first workflow.
 
 ## Install
 
