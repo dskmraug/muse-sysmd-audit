@@ -1,6 +1,6 @@
 name: "muse-sysmd-konmari"
 title: "システムmdファイルの監査"
-description: "Muse のシステムmdファイル（SOUL.md／IDENTITY.md／USER.md／AGENTS.md／MEMORY.md／TOOLS.md）の監査をするときに使う。最初に各箇条が残すべき事実かの取捨選択（第0観点）を行い、残すものだけを置き場の正しさ、正本の一元化、冗長、古い事実、構造化、発火点、one-in-one-out、receipt などの観点で棚卸しし、候補を番号付きで出す。経緯／一覧と判断を分けて切り出す観点と、分類ごとの蒸留停止（取り込まない決まり）の提案も扱う。削除・書き換えは承認後に行う。"
+description: "Muse のシステムmdファイル（SOUL.md／IDENTITY.md／USER.md／AGENTS.md／MEMORY.md／TOOLS.md）の監査をするときに使う。最初に各箇条が残すべき事実かの取捨選択（第0観点）を行い、残すものだけを置き場の正しさ、正本の一元化、冗長、古い事実、構造化、発火点、one-in-one-out、receipt などの観点で棚卸しし、候補を番号付きで出す。経緯／一覧と判断を分けて切り出す観点と、分類ごとに、システムmdへ取り込まない決まり（取込停止）の提案も扱う。削除・書き換えは承認後に行う。"
 category: "Work and knowledge"
 include_in_prompt: true
 skill_improvement:
